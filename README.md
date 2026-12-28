@@ -2,7 +2,7 @@
 
 Portafolio web personal desarrollado como carta de presentación para búsquedas **Trainee / Junior Backend y Full Stack**. Incluye una sección de presentación (*Sobre mí*), proyectos destacados con detalle de arquitectura, stack técnico y acceso directo a CV y canales de contacto.
 
-🌐 **Sitio en vivo:** [https://santiimun.github.io](https://santiimun.github.io)
+🌐 **Sitio en vivo:** [https://santiimun.github.io/portafolio/](https://santiimun.github.io/portafolio/)
 
 ---
 
